@@ -3,7 +3,7 @@
 **Faster alerts. Faster help.** AI-assisted road-accident detection on public cameras, with human verification.
 Built for the Tutedude Buildathon (#BuildForMyCity · #TutedudeBuildathon) — problem statement: CityFix.
 
-- **Live site:** _add your Netlify link here_
+- **Live site:** samart-road-guardian.netlify.app
 - **Live demo (dashboard):** _your Netlify link_`/app.html`
 - **Docs:** [DOCUMENTATION.md](DOCUMENTATION.md) · **Brand kit:** [brand/SmartRoad_Guardian_Brand_Kit.pdf](brand/SmartRoad_Guardian_Brand_Kit.pdf)
 
