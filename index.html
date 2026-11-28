@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SmartRoad Guardian | AI road-accident alerts for faster help</title>
+<meta name="description" content="SmartRoad Guardian watches public road cameras, flags possible accidents with AI, and puts them in front of a human operator in seconds.">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg"><style>
+:root{--bg:#080e19;--card:#101a2a;--line:#26364c;--text:#edf4fc;--mut:#91a1b7;--c1:#45d5df;--c2:#70a7ff;--red:#ff5d6c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,Arial,sans-serif}
+a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:#080e19e6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.5px;text-decoration:none}
+.logo{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--c1),var(--c2));display:grid;place-items:center;color:#07131d;font-weight:800;font-size:13px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px}nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--text)}
+.btn{display:inline-block;padding:13px 22px;border-radius:9px;background:linear-gradient(110deg,var(--c1),var(--c2));color:#07131d;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.hero{padding:84px 0 60px;text-align:center}.tag{display:inline-block;font-size:12px;letter-spacing:1.5px;color:var(--c1);border:1px solid var(--line);border-radius:99px;padding:5px 14px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.1;margin:22px 0 18px}h1 span{background:linear-gradient(110deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);max-width:680px;margin:0 auto 30px;font-size:18px}.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+section{padding:56px 0;border-top:1px solid var(--line)}h2{font-size:30px;margin:0 0 10px}.sub{color:var(--mut);max-width:700px;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}.card h3{margin:8px 0}.card p{margin:0;color:var(--mut);font-size:15px}
+.num{width:34px;height:34px;border-radius:50%;background:#172a3d;color:var(--c1);display:grid;place-items:center;font-weight:700}
+.big{font-size:44px;font-weight:800;color:var(--red);line-height:1.1}.note{font-size:12px;color:var(--mut);margin-top:10px}
+.pill{display:inline-block;background:#172a3d;border:1px solid var(--line);color:#d4e1ef;border-radius:99px;padding:6px 13px;margin:4px 4px 0 0;font-size:13px}
+.warn{background:#302515;border:1px solid #60451f;color:#e4c58d;border-radius:10px;padding:16px;font-size:14px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:13px;text-align:center}
+@media(max-width:700px){nav ul{display:none}.hero{padding:56px 0 40px}}
+</style></head><body>
+<nav><div class="wrap"><a class="brand" href="#"><img src="assets/logo.svg" width="32" height="32" alt="SmartRoad Guardian logo">SmartRoad Guardian</a>
+<ul><li><a href="#problem">Problem</a></li><li><a href="#how">How it works</a></li><li><a href="#features">Features</a></li><li><a href="#tech">Tech</a></li><li><a href="#limits">Limits</a></li></ul>
+<a class="btn" href="app.html">Live demo</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="tag">#BuildForMyCity · #TutedudeBuildathon</span>
+<h1>Faster help after a road accident,<br><span>starting with faster alerts</span></h1>
+<p class="lead">SmartRoad Guardian watches public road cameras, uses AI to flag a possible accident, and puts it in front of a human operator in seconds, so the right people can be told sooner.</p>
+<div class="cta"><a class="btn" href="app.html">Open the live demo →</a><a class="btn ghost" href="#how">See how it works</a></div>
+</div></header>
+
+<section id="problem"><div class="wrap">
+<h2>The problem</h2>
+<p class="sub">After a crash, minutes matter. But many accidents are only noticed when a passer-by stops, calls, and explains where they are. On busy roads and at night, that can take a long time.</p>
+<div class="grid">
+<div class="card"><div class="big">~1.7 lakh</div><p>people died in road accidents in India in 2022.</p><div class="note">Source: MoRTH, Road Accidents in India 2022.</div></div>
+<div class="card"><h3>Delayed notice</h3><p>Control rooms often depend on phone calls from the public, so detection is slow and location details are vague.</p></div>
+<div class="card"><h3>Cameras nobody watches</h3><p>Cities already have cameras, but no one can watch hundreds of screens at once. Incidents are found after the fact.</p></div>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<h2>How it works</h2><p class="sub">AI spots it. A human decides. Nothing is escalated without a person confirming.</p>
+<div class="grid">
+<div class="card"><div class="num">1</div><h3>Watch</h3><p>Public traffic-camera feeds appear in the Camera network, plus any video you add.</p></div>
+<div class="card"><div class="num">2</div><h3>Detect</h3><p>Every few seconds a frame is sent to an AI vision model that decides if it shows a possible accident or fire, with a confidence score.</p></div>
+<div class="card"><div class="num">3</div><h3>Alert</h3><p>If confidence is high enough, a popup appears and a Pending incident is created with the camera, location and AI description.</p></div>
+<div class="card"><div class="num">4</div><h3>Verify</h3><p>An operator in the Incident centre marks it Verified, Responding, Resolved or Rejected, so false alarms never go further.</p></div>
+</div></div></section>
+
+<section id="features"><div class="wrap">
+<h2>What you can do today</h2><p class="sub">All of this works in the live demo.</p>
+<div class="grid">
+<div class="card"><h3>Multi-camera wall</h3><p>View several public camera feeds side by side and add your own streams or video files.</p></div>
+<div class="card"><h3>AI accident detection</h3><p>Automatic scanning with a conservative prompt: when unsure, it stays quiet.</p></div>
+<div class="card"><h3>Instant popup</h3><p>The affected camera is highlighted and the operator sees what the AI saw.</p></div>
+<div class="card"><h3>Incident workflow</h3><p>A live dashboard with counts for pending, verified and responding incidents.</p></div>
+</div></div></section>
+
+<section id="tech"><div class="wrap">
+<h2>Built with</h2><p class="sub">Tools and data we used, disclosed as the Buildathon requires.</p>
+<div><span class="pill">HTML · CSS · JavaScript</span><span class="pill">Netlify (hosting + Functions)</span><span class="pill">Google Gemini API (vision)</span><span class="pill">hls.js</span><span class="pill">Caltrans public camera data</span><span class="pill">Claude (AI coding assistant)</span></div>
+<p class="note">Camera images come from the California Department of Transportation’s public camera programme and are used as demo footage only.</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+<h2>Honest limitations</h2>
+<div class="warn"><b>This is a prototype.</b> Incidents and the sample records are demo data, stored in your browser only. Alerts do not contact real police, ambulance or fire services. The AI can miss accidents or raise false alarms, and public camera images refresh about once a minute, so this is not suitable for real emergency dispatch. Production use would need authentication, a shared database, integration with official services, audit logs and privacy review (including face and number-plate blurring).</div>
+<p class="sub" style="margin-top:22px"><b>Next:</b> shared incident database, SMS/WhatsApp notification to an operator, India camera integrations, and a measured false-alarm rate.</p>
+</div></section>
+
+<section><div class="wrap" style="text-align:center"><h2>See it in action</h2><p class="sub" style="margin:0 auto 24px">Open the demo, add a video, and watch the alert appear.</p><a class="btn" href="app.html">Open the live demo →</a></div></section>
+<footer>SmartRoad Guardian · Built for the Tutedude Buildathon · Not affiliated with any government body · Not for real emergency use</footer>
+</body></html>
